@@ -1,0 +1,3 @@
+Welcome to the people-counting wiki!
+
+This project for people counting is used by many companies like Athena Security INC in there product for [People Counting](https://athena-security.com/people-counting-with-sensors).   It has many attributes such as allowing people to see they have x amount of people left in the room,  ask questions to the person entering the room to make sure they are not sick and to then finally take there temperature before entering with Athena's [Temperature Detection System](https://athena-security.com/temperature-detection).  Combined these three tools can help your business stay safe from unknowing health related issues.   The world has spoken now it is our time to respond.
